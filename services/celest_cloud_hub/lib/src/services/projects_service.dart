@@ -21,7 +21,7 @@ import 'package:drift/drift.dart';
 import 'package:grpc/grpc_or_grpcweb.dart';
 import 'package:grpc/src/server/call.dart';
 import 'package:logging/logging.dart';
-import 'package:protobuf/protobuf.dart' as pb;
+import 'package:protobuf/protobuf.dart' as protobuf;
 import 'package:shelf/src/request.dart';
 
 final class ProjectsService extends ProjectsServiceBase with ServiceMixin {
@@ -621,7 +621,7 @@ final class _GetProjectGatewayHandler extends GatewayHandler {
     : super(requestType: GetProjectRequest(), responseType: Project());
 
   @override
-  Future<pb.GeneratedMessage> deserializeRequest(
+  Future<protobuf.GeneratedMessage> deserializeRequest(
     Request request,
     Map<String, String> routeParameters,
   ) async {
@@ -641,7 +641,7 @@ final class _ListProjectsGatewayHandler extends GatewayHandler {
       );
 
   @override
-  Future<pb.GeneratedMessage> deserializeRequest(
+  Future<protobuf.GeneratedMessage> deserializeRequest(
     Request request,
     Map<String, String> routeParameters,
   ) async {
@@ -673,7 +673,7 @@ final class _UpdateProjectGatewayHandler extends GatewayHandler {
     : super(requestType: UpdateProjectRequest(), responseType: Operation());
 
   @override
-  Future<pb.GeneratedMessage> deserializeRequest(
+  Future<protobuf.GeneratedMessage> deserializeRequest(
     Request request,
     Map<String, String> routeParameters,
   ) async {
@@ -701,7 +701,7 @@ final class _DeleteProjectGatewayHandler extends GatewayHandler {
     : super(requestType: DeleteProjectRequest(), responseType: Operation());
 
   @override
-  Future<pb.GeneratedMessage> deserializeRequest(
+  Future<protobuf.GeneratedMessage> deserializeRequest(
     Request request,
     Map<String, String> routeParameters,
   ) async {
@@ -730,7 +730,7 @@ final class _UndeleteProjectGatewayHandler extends GatewayHandler {
     : super(requestType: UndeleteProjectRequest(), responseType: Operation());
 
   @override
-  Future<pb.GeneratedMessage> deserializeRequest(
+  Future<protobuf.GeneratedMessage> deserializeRequest(
     Request request,
     Map<String, String> routeParameters,
   ) async {
@@ -753,7 +753,7 @@ final class _RenameProjectGatewayHandler extends GatewayHandler {
     : super(requestType: RenameProjectRequest(), responseType: Operation());
 
   @override
-  Future<pb.GeneratedMessage> deserializeRequest(
+  Future<protobuf.GeneratedMessage> deserializeRequest(
     Request request,
     Map<String, String> routeParameters,
   ) async {
@@ -779,7 +779,7 @@ final class _CreateProjectGatewayHandler extends GatewayHandler {
     : super(requestType: CreateProjectRequest(), responseType: Operation());
 
   @override
-  Future<pb.GeneratedMessage> deserializeRequest(
+  Future<protobuf.GeneratedMessage> deserializeRequest(
     Request request,
     Map<String, String> routeParameters,
   ) async {
