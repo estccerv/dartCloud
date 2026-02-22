@@ -19,7 +19,7 @@ import 'package:drift/drift.dart';
 import 'package:drift/isolate.dart';
 import 'package:grpc/grpc.dart';
 import 'package:logging/logging.dart';
-import 'package:protobuf/protobuf.dart' as pb;
+import 'package:protobuf/protobuf.dart' as protobuf;
 import 'package:shelf/src/request.dart';
 
 final class OperationsService extends OperationsServiceBase {
@@ -276,7 +276,7 @@ final class _GetOperationGatewayHandler extends GatewayHandler {
     : super(requestType: GetOperationRequest(), responseType: pb.Operation());
 
   @override
-  Future<pb.GeneratedMessage> deserializeRequest(
+  Future<protobuf.GeneratedMessage> deserializeRequest(
     Request request,
     Map<String, String> routeParameters,
   ) async {
@@ -296,7 +296,7 @@ final class _ListOperationsGatewayHandler extends GatewayHandler {
       );
 
   @override
-  Future<pb.GeneratedMessage> deserializeRequest(
+  Future<protobuf.GeneratedMessage> deserializeRequest(
     Request request,
     Map<String, String> routeParameters,
   ) async {

@@ -21,7 +21,7 @@ import 'package:drift/drift.dart';
 import 'package:grpc/grpc_or_grpcweb.dart';
 import 'package:grpc/src/server/call.dart';
 import 'package:logging/logging.dart';
-import 'package:protobuf/protobuf.dart' as pb;
+import 'package:protobuf/protobuf.dart' as protobuf;
 import 'package:shelf/src/request.dart';
 
 final class OrganizationsService extends OrganizationsServiceBase
@@ -426,7 +426,7 @@ final class _GetOrganizationGatewayHandler extends GatewayHandler {
       );
 
   @override
-  Future<pb.GeneratedMessage> deserializeRequest(
+  Future<protobuf.GeneratedMessage> deserializeRequest(
     Request request,
     Map<String, String> routeParameters,
   ) async {
@@ -446,7 +446,7 @@ final class _ListOrganizationsGatewayHandler extends GatewayHandler {
       );
 
   @override
-  Future<pb.GeneratedMessage> deserializeRequest(
+  Future<protobuf.GeneratedMessage> deserializeRequest(
     Request request,
     Map<String, String> routeParameters,
   ) async {
@@ -481,7 +481,7 @@ final class _UpdateOrganizationGatewayHandler extends GatewayHandler {
       );
 
   @override
-  Future<pb.GeneratedMessage> deserializeRequest(
+  Future<protobuf.GeneratedMessage> deserializeRequest(
     Request request,
     Map<String, String> routeParameters,
   ) async {
@@ -513,7 +513,7 @@ final class _DeleteOrganizationGatewayHandler extends GatewayHandler {
       );
 
   @override
-  Future<pb.GeneratedMessage> deserializeRequest(
+  Future<protobuf.GeneratedMessage> deserializeRequest(
     Request request,
     Map<String, String> routeParameters,
   ) async {
@@ -545,7 +545,7 @@ final class _UndeleteOrganizationGatewayHandler extends GatewayHandler {
       );
 
   @override
-  Future<pb.GeneratedMessage> deserializeRequest(
+  Future<protobuf.GeneratedMessage> deserializeRequest(
     Request request,
     Map<String, String> routeParameters,
   ) async {
@@ -571,7 +571,7 @@ final class _RenameOrganizationGatewayHandler extends GatewayHandler {
       );
 
   @override
-  Future<pb.GeneratedMessage> deserializeRequest(
+  Future<protobuf.GeneratedMessage> deserializeRequest(
     Request request,
     Map<String, String> routeParameters,
   ) async {
@@ -601,7 +601,7 @@ final class _CreateOrganizationGatewayHandler extends GatewayHandler {
       );
 
   @override
-  Future<pb.GeneratedMessage> deserializeRequest(
+  Future<protobuf.GeneratedMessage> deserializeRequest(
     Request request,
     Map<String, String> routeParameters,
   ) async {
