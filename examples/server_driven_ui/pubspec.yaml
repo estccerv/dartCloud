@@ -1,0 +1,37 @@
+name: server_driven_ui
+description: An example of server-driven UI using Celest and rfw.
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.0
+  flutter: ">=3.29.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  rfw: ^1.1.0
+  server_driven_ui_client:
+    path: celest/client/
+
+dependency_overrides:
+  celest:
+    path: ../../packages/celest
+  celest_ast:
+    path: ../../packages/celest_ast
+  celest_auth:
+    path: ../../packages/celest_auth
+  celest_cloud:
+    path: ../../packages/celest_cloud
+  celest_core:
+    path: ../../packages/celest_core
+  celest_db_studio:
+    path: ../../packages/celest_db_studio
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

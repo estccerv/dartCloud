@@ -1,0 +1,9 @@
+name: server_driven_ui_client
+description: The Celest client for the server driven UI example.
+publish_to: none
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  celest_core: ^1.0.0
